@@ -2,7 +2,7 @@
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Luka Kovačević| 10.10.2025. |
 |  0.2 | Dodani funkcijski i nefunkcijski zahtjevi    | Filip Šturlić  | 22.10.2025. |
-|      |                       |         |            |
+|  0.2.1   | Ažurirani funkcijski i nefunkcijski zahtjevi   | Filip Šturlić  | 28.10.2025. |
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
