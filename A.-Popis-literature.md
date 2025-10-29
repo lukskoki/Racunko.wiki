@@ -9,3 +9,5 @@ Engineering, Rutgers University, http://www.ece.rutgers.edu/˜marsic/
 books/SE
 5. The Unified Modeling Language, https://www.uml-diagrams.org/
 6. Astah Community, http://astah.net/editions/uml-new
+7. Brainvire. (2020, October 19). Six Benefits of Using MVC Model for Effective Web Application Development. Brainvire. https://www.brainvire.com/six-benefits-of-using-mvc-model-for-effective-web-application-development/
+8. Izvor slike 4.1, https://medium.com/@nwonahr/understanding-the-model-view-controller-mvc-pattern-97c6e057d96a
