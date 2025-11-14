@@ -13,4 +13,4 @@
 |  0.8 | Dodan dijagram razreda, dijagram baze te opis tablica | Filip Šturlić | 14.11.2025. |
 |  0.9.1 | Ažuriran Readme.md, dodana licenca | Filip Šturlić | 14.11.2025. |
 |  0.9.2 | Ažurirani funkcijski i nefunkcijski zahtjevi, obrasci uporabe, dijagrami obrasca uporabe, opis zadatka, arhitektura sustava, literatura | Filip Šturlić | 14.11.2025. |
-|  1.0 | Ažuriran prikaz aktivnosti grupe za kraj 1. revizije | Luka Kovačević | 14.11.2025. |
+|  1.0 | Ažuriran prikaz aktivnosti grupe za kraj 1. revizije | Luka Kovačević, Filip Šturlić | 14.11.2025. |
