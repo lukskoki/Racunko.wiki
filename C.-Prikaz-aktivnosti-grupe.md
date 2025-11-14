@@ -44,7 +44,7 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/34a6b9ab-3eb6-4a68-8ae6-42d0c6a34c92">
 </p>
-<p align="center">Slika B.1: Gantt Dijagram</p>
+<p align="center">Slika C.1: Gantt Dijagram</p>
 
 # Tablica aktivnosti
 
