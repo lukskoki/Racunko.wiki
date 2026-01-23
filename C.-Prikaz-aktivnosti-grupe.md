@@ -40,6 +40,60 @@
   > * Sve je bilo spremno za prvu predaju, pa je dogovoreno poboljšati dizajn i user experience na frontendu
   > * Dodano još 3 stavke u dokumentaciji
 
+## 6. sastanak
+
+* **Datum:** 10. 12. 2025.
+* **Teme sastanka:**
+
+  > * Definirani planovi:
+  >
+  >   * Imati funkcionalnu aplikaciju do Božića
+  >   * Nakon Božića prilagoditi dizajn i popraviti sitne bugove
+  > * Plan za sljedeća dva tjedna:
+  >
+  >   * Chatbot page
+  >   * Home page
+  >   * Group page
+  >   * Profile page
+  > * Raspodjela zadataka:
+
+**Frontend:**
+
+> * Chatbot page – Luka Kovačević
+> * Group page – Timon Menalo
+> * Home page – Luka Majcen
+
+**Backend:**
+
+> * Sve potrebno za chatbot – Ante Galić i Luka Kovačević
+> * Sve za Group i Home page – Luka Uršić i Luka Kovačević
+
+
+## 7. sastanak
+
+* **Datum:** 5. 1. 2026.
+* **Teme sastanka:**
+
+  > * Dogovorena daljnja implementacija:
+  >
+  >   * Home tab (analytics endpoint)
+  >   * Group page
+
+
+## 8. sastanak
+
+* **Datum:** 14. 1. 2026.
+* **Teme sastanka:**
+
+  > * Napravljena daljnja podjela zadataka:
+
+  > * **Timon Menalo** – prikaz ekrana za člana grupe pri kliku na člana (slično kao u Home pageu)
+  > * **Luka Uršić** – vraćanje expenses u analytics endpoint te endpoint za dodavanje i brisanje expenses
+  > * **Luka Majcen** – dio Home pagea ispod glavnog prikaza za prikaz i upravljanje expensesima
+  > * **Ante Galić** – logout endpoint usklađen s Google autentifikacijom (ako bude potrebno)
+  > * **Luka Kovačević** – ispravak bugova vezanih uz chatbot i izrada testova
+
+
 # Plan rada
 <p align="center">
   <img src="https://github.com/user-attachments/assets/34a6b9ab-3eb6-4a68-8ae6-42d0c6a34c92">
@@ -61,16 +115,18 @@
 * Arhitektura i dizajn sustava - F. Šturlić (2h)
 * Baza podataka - L. Uršić (3.5h). F. Šturlić (1h)
 * Dijagram razreda - L. Uršić (2h), F. Šturlić (0.5h)
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
+* Implementacijski dijagram razreda - F. Šturlić (0.5h)
+* Dijagram stanja - F. Šturlić (2h)
+* Dijagram aktivnosti - F. Šturlić (2h)
+* Dijagram komponenti - F. Šturlić (3h)
+* Korištene tehnologije i alati - F. Šturlić (1h)
+* Ispitivanje programskog rješenja - A. Galić (Backend - 3h), L. Kovačević (Frontend - 2h), F. Šturlić (1h)  
+* Dijagram razmještaja - F. Šturlić (1h)
+* Upute za puštanje u pogon - L. Kovačević (2h)
 * Dnevnik sastajanja - L. Kovačević (0.5h)
-* Zaključak i budući rad
+* Zaključak i budući rad - F. Šturlić (1h)
 * Popis literature - F. Šturlić (0.5h)
+* Prezentacija - F.Šturlić (2h)
  ---
 ## Izrada aplikacije:
 
@@ -82,6 +138,14 @@
 * Pisanje Serializer-a za modele – L. Uršić(4h)
 * Pisanje API endpoint-a – L. Uršić (6h)
 * Testiranje endpoint-a – L. Uršić (2h)
+* Chatbot funkcionalnost - L. Kovačević (1h)
+* Analitika za home page - L. Kovačević (1h)
+* Različita nadogradnja - L. Kovačević (2h)
+* Endpoint za logout i poziv na endpoint u frontendu - A. Galić (1h)
+* Backend dio chatbota - A. Galić (10h)
+* Endpointi za group page - T. Menalo (2h), L. Uršić (5h)
+* Endpointi za expense - L. Uršić(3h)
+* Endpointi za home page i expensove - L. Majcen (2h)
 
 ### Frontend:
 * Landing, login i signup ekrani, dizajn (boje, sjene, tab bar), state za inpute, validacija i osnovni API pozivi - L. Kovačević (5h)
@@ -96,6 +160,15 @@
 * Početna stranica - L. Majcen (5h)
 * Postavljanje profila nakon registracije - L. Majcen (20h)
 * Povezivanje podataka za postavljanje profila sa bazom i backendom - L. Majcen (10h)
+* Chatbot page - L. Kovačević (2h)
+* Home page - L. Kovačević (2h)
+* Razliciti bug fixed i nadogradnja - L. Kovačević (2h)
+* Profile page na frontendu sa osnovnim informacijama korisnika - A. Galić (2h)
+* Endpoint testovi za user, transaction i chatbot app- A. Galić (3h)
+* Mali popravci u frontendu - A. Galić(~1h)
+* Group page - T. Menalo (6h)
+* Bug fix na frontendu - T. Menalo (2h)
+* Home page frontend - L. Majcen (6h)
 
 ### Frontend transakcije:
 * Hook za slanje transakcija, analiza računa, available categories, popup za kategorije, poboljšanja manual unosa i bottom bara - L. Kovačević (5h)
@@ -106,16 +179,13 @@
 
 
 # Dijagram pregleda promjena 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/65aacc3e-fb60-4633-b7b6-7367fb26fb10">
+</p>
+<p align="center">Slika C.2: Dijagram pregleda promjena</p>
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
+Tijekom razvoja aplikacije najveći izazovi bili su usklađivanje rokova, implementacija složenih funkcionalnosti poput AI prepoznavanja računa i upravljanja grupama te sinkronizacija backend i frontend dijela. Problemi su riješeni kroz redovite timske sastanke, podjelu zadataka prema ekspertizi članova tima i stalno testiranje implementiranih rješenja. Naučili smo važnost komunikacije, planiranja i prilagodbe prioriteta, što je značajno doprinijelo uspješnom završetku projekta.
 
